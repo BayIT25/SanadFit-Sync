@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --navy: #10243b;
+  --teal: #08675e;
+  --mint: #9aead7;
+  --muted: #42566a;
+  --border: #dbe6eb;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+  color: var(--navy);
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--teal); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2 { line-height: 1.16; }
+h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 5rem); letter-spacing: -.05em; }
+h2 { margin: 0 0 .6rem; font-size: 1.35rem; }
+p { margin: 0 0 1rem; }
+code { overflow-wrap: anywhere; }
+
+.wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
+.site-header { border-bottom: 1px solid var(--border); }
+.brand { color: var(--navy); font-size: 1.3rem; font-weight: 800; text-decoration: none; }
+.brand span { color: var(--teal); }
+.hero { padding-block: clamp(3.5rem, 10vw, 8rem); background: var(--navy); color: #fff; }
+.eyebrow { color: var(--teal); font-size: .85rem; font-weight: 750; letter-spacing: .06em; }
+.hero .eyebrow { color: var(--mint); }
+.intro { max-width: 33rem; margin-block: 1rem 1.7rem; color: #e1edf3; font-size: clamp(1.15rem, 3vw, 1.5rem); }
+.button { display: inline-block; padding: .65rem 1rem; border-radius: .35rem; background: var(--mint); color: var(--navy); font-weight: 700; }
+.hero a:focus-visible { outline-color: #fff; }
+.content { padding-block: clamp(2rem, 6vw, 4rem); }
+.content p, .site-footer { color: var(--muted); }
+.content .eyebrow { color: var(--teal); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem 3rem; }
+.policy { max-width: 46rem; }
+.policy h1 { font-size: clamp(2.4rem, 6vw, 4rem); }
+.policy h2 { margin-top: 2rem; }
+.notice { margin-top: 1.5rem; padding: .8rem 1rem; border-inline-start: 4px solid var(--teal); background: #edf8f5; }
+.site-footer { border-top: 1px solid var(--border); font-size: .9rem; }
